@@ -7,7 +7,7 @@ import Home from './pages/Home';
 import Review from './pages/Review';
 import About from './pages/About';
 // import AddReview from './pages/AddReview';
-import './App.css';
+// import './App.css';
 
 function App() {
   return (
